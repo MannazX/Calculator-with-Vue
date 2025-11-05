@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Selenium webapp test</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- TODO: Import Vue.js core library -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+
+<body>
+    <div class="nav-bar"></div>
+
+    <div id="app">
+        <h1>{{ intro }}</h1>
+        <div>
+            <form>
+            <label for="number1"></label>
+            <input type="text" v-model.number="number1" id="num1" name="num1" value="First Number">
+            <p>+</p>
+            <label for="number2"></label>
+            <input type="text" v-model.number="number2" id="num2" name="num2" value="Second Number">
+            <input type="button" v-on:click="assignSum" id="equals" value="="></button>
+            <br>
+            <br>
+            <div>{{ result }}</div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+    <script>
+        app.mount('#app');
+    </script>
+</body>
+
+</html>
