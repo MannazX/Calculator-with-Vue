@@ -7,7 +7,7 @@ const app = Vue.createApp({
     },
     methods: {
         assignSum() {
-            this.result = parseInt(this.num1) + parseInt(this.num2)
+            this.result = parseInt(this.number1) + parseInt(this.number2)
         }
     },
     computed: {
