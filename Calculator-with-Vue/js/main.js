@@ -1,7 +1,7 @@
 const app = Vue.createApp({
     data() {
         return {
-            intro : "Calculator made using Vue.js and Selenium Framework",
+            intro : "Calculator made using Vue.js",
             result : 0
         }
     },
